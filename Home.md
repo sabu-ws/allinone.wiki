@@ -3,4 +3,4 @@
 ## Summary
 - [Requirements](https://github.com/SABU-WS/SABU/wiki/Requirements)
 - [Setup](https://github.com/SABU-WS/SABU/wiki/Setup)
-- [Admin panel](https://github.com/SABU-WS/SABU/wiki/AdminPanel)
+- [Admin Panel](https://github.com/SABU-WS/SABU/wiki/AdminPanel)
