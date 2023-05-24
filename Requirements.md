@@ -7,7 +7,7 @@ ARM64 and AM64 are supported
 
 ## Hardware
 ### Memory  
-SABU needs a minimum of **2GB** and we recommend a minimum **4GB**.  
+SABU needs a minimum of **4GB** and we recommend **8GB**.  
 
 ### Storage  
 SABU needs a minimum of **16GB**.  
