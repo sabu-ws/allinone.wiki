@@ -11,6 +11,18 @@ sudo apt update
 sudo apt install git -y
 ```
 
+Configure your network interface
+```
+sudo nano /etc/network/interfaces
+
+# The primary network interface
+auto NETWORK_INTERFACE
+iface NETWORK_INTERFACE inet static
+address X.X.X.X
+netmask X.X.X.X
+gateway X.X.X.X
+```
+
 Start SABU Installation
 ```bash
 # Clone the repositorie
