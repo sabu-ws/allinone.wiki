@@ -4,8 +4,9 @@ Before setup, read the [requirements](https://github.com/SABU-WS/SABU/wiki/Requi
 ## 🔧 How to install
 Prepare your environnement
 ```bash
-# Update
+# Update & Upgrade
 sudo apt update
+sudo apt upgrade -y
 
 # Install git
 sudo apt install git -y
@@ -21,6 +22,9 @@ iface NETWORK_INTERFACE inet static
 address X.X.X.X
 netmask X.X.X.X
 gateway X.X.X.X
+
+sudo nano /etc/resolv.conf
+nameserver X.X.X.X
 ```
 
 Start SABU Installation
