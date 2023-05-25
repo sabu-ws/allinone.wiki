@@ -16,7 +16,6 @@ Configure your network interface
 ```
 sudo nano /etc/network/interfaces
 
-# The primary network interface
 auto NETWORK_INTERFACE
 iface NETWORK_INTERFACE inet static
 address X.X.X.X
@@ -32,7 +31,7 @@ sudo systemctl restart networking.service
 Start SABU Installation
 ```bash
 # Clone the repositorie
-git clone https://github.com/SABU-BSI/SABU.git
+git clone https://github.com/SABU-WS/SABU.git
 cd SABU
 
 # Run the installation script
