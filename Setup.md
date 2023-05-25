@@ -25,6 +25,8 @@ gateway X.X.X.X
 
 sudo nano /etc/resolv.conf
 nameserver X.X.X.X
+
+sudo systemctl restart networking.service
 ```
 
 Start SABU Installation
