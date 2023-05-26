@@ -16,6 +16,8 @@ Configure your network interface
 ```
 sudo nano /etc/network/interfaces
 
+# Replace NETWORK_INTERFACE by your interface
+# Replace X.X.X.X by your network configuration
 auto NETWORK_INTERFACE
 iface NETWORK_INTERFACE inet static
 address X.X.X.X
