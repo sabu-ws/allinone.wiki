@@ -14,8 +14,6 @@ SABU needs a minimum of **16GB**.
 
 ## Software
 Linux Debian 11 (updated)  
-Git package (`sudo apt install git`)
-
 
 ## Other
 Internet access
