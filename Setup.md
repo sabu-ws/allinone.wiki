@@ -33,6 +33,7 @@ Start SABU Installation
 # Clone the repositorie
 git clone https://github.com/SABU-WS/SABU.git
 cd SABU
+chmod +x ./setup.sh
 
 # Run the installation script
 ./setup.sh
