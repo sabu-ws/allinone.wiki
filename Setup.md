@@ -1,7 +1,7 @@
 # SABU - Setup
 Before setup, read the [requirements](https://github.com/SABU-WS/SABU/wiki/Requirements)
 
-## 🔧 How to install
+## How to install
 Prepare your environnement
 ```bash
 # Update & Upgrade
