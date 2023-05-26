@@ -13,7 +13,7 @@ sudo apt install git -y
 ```
 
 Configure your network interface
-```
+```bash
 sudo nano /etc/network/interfaces
 
 # Replace NETWORK_INTERFACE by your interface
