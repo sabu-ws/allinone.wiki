@@ -13,7 +13,7 @@ SABU needs a minimum of **4GB** and we recommend **8GB**.
 SABU needs a minimum of **16GB**.  
 
 ## Software
-Linux Debian 11 (updated)  
+Linux Debian 12 (updated)  
 
 ## Other
 Internet access
