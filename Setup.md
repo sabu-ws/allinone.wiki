@@ -39,6 +39,7 @@ cd SABU
 chmod +x ./setup.sh
 
 # Run the installation script
+# Please use root user
 ./setup.sh
 
 # During installation : Set password of sabu user
