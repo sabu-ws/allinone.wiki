@@ -1,4 +1,4 @@
-# SABU - Setup
+# 🔧 SABU - Setup
 Before setup, read the [requirements](https://github.com/SABU-WS/SABU/wiki/Requirements)
 
 ## How to install
