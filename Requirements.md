@@ -13,7 +13,7 @@ We recommend a minimum of **16GB**.
 
 ## Software
 Linux Debian, Version **11** (Bullseye) or **12** (Bookworm).  
-(Other distributions will be available in the future)
+(Others distributions will be available in the future)
 
 ## Other
 Static IP network configuration (See Setup page)  
