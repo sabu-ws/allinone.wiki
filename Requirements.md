@@ -1,19 +1,20 @@
 # SABU - Requirements
 For best performance, stability and functionality we have documented some recommendations for running SABU.
 
-
-## Architecture
-ARM64 and AM64 are supported
-
 ## Hardware
+### Architecture
+**ARM64** and **AMD64** are supported
+
 ### Memory  
 SABU needs a minimum of **4GB** and we recommend **8GB**.  
 
 ### Storage  
-SABU needs a minimum of **16GB**.  
+We recommend a minimum of **16GB**.  
 
 ## Software
-Linux Debian 12 (updated)  
+Linux Debian, Version **11** (Bullseye) or **12** (Bookworm).  
+(Other distributions will be available in the future)
 
 ## Other
+Static IP network configuration (See Setup page)  
 Internet access
