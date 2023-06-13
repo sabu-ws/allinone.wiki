@@ -1,4 +1,4 @@
-# SABU - Home
+# 🔰 SABU - Home
 Welcome to the wiki of the **SABU (Secure Against Bad USB) - Whitestation**
 
 ## Summary
