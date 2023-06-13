@@ -1,4 +1,4 @@
-# SABU - Requirements
+# 📋 SABU - Requirements
 For best performance, stability and functionality we have documented some recommendations for running SABU.
 
 ## ⚠️Warning
