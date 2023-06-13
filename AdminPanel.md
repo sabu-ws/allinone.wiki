@@ -1,3 +1,3 @@
-# SABU - Admin Panel
+# 🧰 SABU - Admin Panel
 
 🚧 Redaction in progress
