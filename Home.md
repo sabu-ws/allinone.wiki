@@ -1,5 +1,5 @@
 # 🔰 SABU - Home
-Welcome to the wiki of the **SABU (Secure Against Bad USB) - Whitestation**
+Welcome to the wiki of the **SABU (Secure Against Bad USB Key) - Whitestation**
 
 ## Summary
 - [About](https://github.com/SABU-WS/SABU/wiki/About)
