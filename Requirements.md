@@ -8,7 +8,7 @@ Do not install SABU on a virtual machine !
 
 ## 🖥️Hardware
 ### Architecture
-**ARM64** and **AMD64** are supported
+**ARM** and **AMD64** are supported
 
 ### Processor
 No recommended minimum, but the more CPU cores you have, the faster the tasks will run.
