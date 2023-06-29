@@ -12,13 +12,16 @@ sudo apt upgrade -y
 sudo apt install git -y
 ```
 
-Start SABU Installation
+Download the project
 ```bash
 # Clone the repositorie
 git clone https://github.com/SABU-WS/SABU.git
 cd SABU
 chmod +x ./setup.sh
+```
 
+Start SABU Installation
+```bash
 # Run the installation script
 # Please use root user
 ./setup.sh
